@@ -1,0 +1,7 @@
+# Disable directory listing so visitors cannot browse the client/ folder contents.
+# Without this, Apache would display a file list if no index file is present.
+Options -Indexes
+
+# Ensure .php files in this directory are executed by the PHP handler.
+# Needed on some XAMPP configurations where the MIME type is not registered globally.
+AddType application/x-httpd-php .php

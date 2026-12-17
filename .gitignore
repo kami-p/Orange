@@ -1,0 +1,5 @@
+db_secret.php
+sftp.json
+*.sql
+*.log
+.vscode/

@@ -39,7 +39,7 @@ if (!$isInfinityFree) {
     define('DB_PORT', 3306);
     define('DB_NAME', 'if0_42103753_orange_db');
     define('DB_USER', 'if0_41306537');
-    define('DB_PASS', 'WQrzKHfNXZrjt');
+    require __DIR__ . '/db_secret.php';   // Defines DB_PASS, kept out of Git
 }
 
 // ── PDO connection ───────────────────────────────────────────────────────────
